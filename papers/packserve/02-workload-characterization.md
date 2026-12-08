@@ -48,9 +48,7 @@ Assume:
 
 New input tokens requiring prefill computation:
 
-\[
-192{,}000(1-0.777)=42{,}816
-\]
+$$[192{,}000(1-0.777)=42{,}816]$$
 
 Thus, 149,184 input tokens can be reused, assuming their cached KV entries remain available.
 
